@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: unzip -o ChessTrainer_corregido.zip
+      - run: bash fetch_pieces.sh
       - uses: actions/setup-java@v6
         with:
           distribution: temurin
